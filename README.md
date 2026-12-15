@@ -48,3 +48,8 @@ Developed as part of my Games Networking and Security module at the University o
 
 <img width="991" height="419" alt="image" src="https://github.com/user-attachments/assets/7ede66ea-4ebb-4179-9a1c-7d3af7e68748" />
 
+## Main Menu
+
+<img width="1067" height="570" alt="Screenshot 2026-11-26 224549" src="https://github.com/user-attachments/assets/6106d032-a055-46f2-81fa-bf847f1db84a" />
+
+
